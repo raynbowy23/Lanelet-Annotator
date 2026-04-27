@@ -1,0 +1,17 @@
+[project]
+name = "lanelet-annotator"
+version = "0.1.0"
+description = "Interactive PyQt5 tool for annotating lane polylines and inter-lane relationships on still frames or video frames."
+requires-python = ">=3.9"
+dependencies = [
+    "PyQt5>=5.15",
+    "opencv-python-headless>=4.5",
+    "numpy>=1.21",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
